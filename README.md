@@ -1,4 +1,4 @@
-# 📦 Sistem Manajemen Produk - Laravel 11
+# 📦 Sistem Manajemen Produk 
 
 Aplikasi web lengkap untuk mengelola inventori produk dengan fitur **CRUD** (Create, Read, Update, Delete), **sinkronisasi dari API eksternal**, dan **RESTful API** yang production-ready.
 
